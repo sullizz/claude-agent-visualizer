@@ -1,0 +1,58 @@
+/* Dark Table Styles */
+.dark-table {
+  background: transparent !important;
+}
+
+.dark-table .ant-table {
+  background: transparent !important;
+  color: #f3f4f6 !important;
+}
+
+.dark-table .ant-table-container {
+  background: transparent !important;
+}
+
+.dark-table .ant-table-content {
+  background: transparent !important;
+}
+
+.dark-table .ant-table-thead > tr > th {
+  background: #111827 !important;
+  color: #9ca3af !important;
+  border-bottom: 1px solid #374151 !important;
+}
+
+.dark-table .ant-table-tbody > tr > td {
+  background: transparent !important;
+  border-bottom: 1px solid #1f2937 !important;
+  color: #f3f4f6 !important;
+}
+
+.dark-table .ant-table-tbody > tr:hover > td {
+  background: #1f2937 !important;
+}
+
+.dark-table .ant-table-placeholder {
+  background: transparent !important;
+  color: #6b7280 !important;
+}
+
+.dark-table .ant-table-empty {
+  background: transparent !important;
+}
+
+.dark-table .ant-table-cell {
+  background: transparent !important;
+}
+
+.dark-table .ant-table-wrapper {
+  background: transparent !important;
+}
+
+.dark-table .ant-table-header {
+  background: transparent !important;
+}
+
+.dark-table .ant-table-body {
+  background: transparent !important;
+}
